@@ -27,6 +27,10 @@ Some order histories only live in a phone app, so use screenshots or email recei
 
 No connections? Thirty to sixty photos and an honest interview are enough.
 
+## Keep or disconnect
+
+Before you connect anything, the prompt asks whether the connections should stay or go once you're finished. If you pick "go", the AI signs out of the sites it can and checks each one. Most assistants can't remove connected apps by themselves, so it shows you where to do that.
+
 ## It's private
 
 The recap is for you and the people in it. The prompt tells the AI to make one version and never to post or publish it.

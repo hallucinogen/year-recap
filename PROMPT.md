@@ -22,6 +22,14 @@ Tell me in a short list what you can and can't open in this chat. Then ask me to
 | Food orders and shopping | Our habits: the dish we kept ordering, the phase we went through, what we bought for a big day | Screenshots of the order history, or receipts in my email |
 | Rides, music, films, fitness, reading | More small habits | A screenshot of a yearly summary, or skip it |
 
+Before I connect anything, ask me one more thing: **when we're finished, should the connections stay or go?**
+
+- **Keep them:** easier if I want changes later, or to do this again next year.
+- **Disconnect them:** safer and more private.
+- **Decide site by site.**
+
+Tell me which ones you can disconnect yourself and which ones I'll have to do. Then follow my choice in step 8.
+
 Rules for access:
 
 - If you use a browser, I sign in myself. Never ask me for a password.
@@ -138,5 +146,19 @@ Then ask: "What's wrong, what's missing, and what should be bigger?" Change it u
 Check every date and name against the timeline. Open what you made and look at every slide, room or scene.
 
 This is private, for me and the people I chose. Make one version. Don't post it, publish it or create a public link.
+
+## 8. Keep or disconnect
+
+First ask whether I'm done with changes. Then do what I chose in step 1.
+
+**If I said keep:** list what is still connected or signed in, so I know.
+
+**If I said disconnect:**
+
+- Sign out of each site I signed in to for this, in the browser you used. Then open the site again to check that it worked.
+- If you used my everyday browser, don't sign me out of anything. Close the tabs you opened and tell me how to remove your access to the browser.
+- For connected apps you can't remove yourself, give me the exact place to do it. Remind me to remove the access on the other side too, for example in my Google account.
+- Delete any copies of photos or files you saved outside the finished recap, if you can. Tell me what stays in this chat, because deleting that is up to me.
+- Finish with a short list: disconnected and checked, still connected, and what I need to do. Never say something is disconnected unless you checked.
 
 Start with step 1.
