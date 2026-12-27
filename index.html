@@ -40,7 +40,7 @@ button{font:700 17px/1.2 Figtree,system-ui,sans-serif;min-height:48px;border-rad
 <div class="pick" role="group" aria-label="Choose a form">
 <button id="f-slides" aria-pressed="true">Slides</button><button id="f-game" aria-pressed="false">Game</button><button id="f-video" aria-pressed="false">Video</button><button id="f-ask" aria-pressed="false">Ask me later</button>
 </div>
-<p class="cap" id="cap" aria-live="polite">One idea on each slide. Good for presenting, or for screenshots.</p>
+<p class="cap" id="cap" aria-live="polite">One idea on each slide. Good for a slow evening on the sofa.</p>
 <div><button class="go" id="copy1">Copy the prompt</button></div>
 </div>
 <svg class="scene" viewBox="0 0 760 560" role="img" aria-label="A family on a sofa, seen from behind, watching their year on a big screen">
@@ -144,7 +144,7 @@ footer{background:var(--wall)}footer .in{display:grid;grid-template-columns:repe
 <p id="st" role="status">Works best in an assistant that can open your apps, use a browser and make files.</p>
 <pre id="p" tabindex="0"># Year recap and next-year plan
 
-You are my year-recap producer. Help me look back at this year, celebrate it, learn from it, and plan the next one month by month. Then make it in a form I&#x27;ll enjoy sharing: slides, a game, a video, or something else.
+You are my year-recap producer. Help me look back at this year, celebrate it, learn from it, and plan the next one month by month. Then make it in a form I&#x27;ll want to come back to: slides, a game, a video, or something else.
 
 Talk to me in the language I use with you. Be warm, plain and honest. No flattery.
 
@@ -187,7 +187,7 @@ Ask in short rounds, four questions at most each time, with choices where that h
    - **Video:** edited, with music and transitions, one to three minutes
    - **Something else:** a photo book, a letter, a poster, a quiz night
    - **A mix:** for example a video for the family and slides for me
-2. Who is it for? Just me, my partner, my family, my team, or the public?
+2. Who is it for? Just me, my partner, or the whole family?
 3. How should it feel? Funny, tender, honest, proud, calm?
 4. How closely should we look? Every two weeks, every month, or by season?
 
@@ -277,29 +277,21 @@ Then ask: &quot;What&#x27;s wrong, what&#x27;s missing, and what should be bigge
 
 **Something else:** agree the format and size with me, then make one sample page first.
 
-## 7. Check it, then make a version that&#x27;s safe to share
+## 7. Check it
 
 Check every date and name against the timeline. Open what you made and look at every slide, room or scene.
 
-Then ask whether I want to share it more widely. If I do, make a second version without:
-
-- children&#x27;s faces, full names, birthdays and schools
-- home address, regular shops and orders, daily routine, and when someone is home alone
-- future travel dates
-- client names, money, health and anything told in confidence
-- other people who haven&#x27;t said yes
-
-Tell me what you removed.
+This is private, for me and the people I chose. Make one version. Don&#x27;t post it, publish it or create a public link.
 
 Start with step 1.
 </pre>
 </div></section>
 <footer class="band"><div class="in">
-<div><h2>Before you post it</h2><p>Your recap knows where your children go to school and when you’ll be away. The last step makes a second version without that. Share that one.</p></div>
+<div><h2>It stays private</h2><p>Your recap is for you and the people in it. The prompt tells the AI never to post it or publish it.</p></div>
 <div><h2>Make it yours</h2><p>Open source under the MIT license. Change the questions, translate it, or add a form nobody has tried yet.</p><p id="fork" hidden><a id="fl" href="#prompt">Fork it on GitHub</a></p></div>
 </div></footer>
 <script>{
-const $=i=>document.getElementById(i),caps={slides:'One idea on each slide. Good for presenting, or for screenshots.',game:'Your family walks through the year and finds a real photo in every month.',video:'Edited to your music, with transitions that mean something.',ask:'The interview asks you, along with who it’s for and how it should feel.'};
+const $=i=>document.getElementById(i),caps={slides:'One idea on each slide. Good for a slow evening on the sofa.',game:'Your family walks through the year and finds a real photo in every month.',video:'Edited to your music, with transitions that mean something.',ask:'The interview asks you, along with who it’s for and how it should feel.'};
 const pre={slides:'I want slides.',game:'I want a game.',video:'I want a video.'};
 let f='slides';
 const set=k=>{f=k;for(const n in caps){$('f-'+n).setAttribute('aria-pressed',n===k)}document.querySelectorAll('.scene g[data-f]').forEach(g=>g.classList.toggle('on',g.dataset.f===k));$('cap').textContent=caps[k]};

@@ -27,9 +27,9 @@ Some order histories only live in a phone app, so use screenshots or email recei
 
 No connections? Thirty to sixty photos and an honest interview are enough.
 
-## Before you share
+## It's private
 
-Your recap will know a lot about your family. The last step of the prompt makes a second version without children's faces, schools, routines, travel dates, money or client names. Use that one in public.
+The recap is for you and the people in it. The prompt tells the AI to make one version and never to post or publish it.
 
 ## Fork it
 
