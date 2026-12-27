@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Year recap prompt</title>
+<meta name="claude:search" content="A page that gives away one long prompt for making a personal year in review with an AI assistant. A visitor picks slides, a game or a video, copies the prompt, and reads what to connect and which interview questions to expect. Coral living-room illustration with a family watching a projected screen. Also known as an annual review, yearly wrapped or next-year planner.">
+<meta name="description" content="One prompt that turns your year into slides, a game or a video, then plans the next one with you.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Gabarito:wght@700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0913);--ink:light-dark(#3a0d22,#ffeae2);--wall:light-dark(#ff8066,#7a2038);--soft:light-dark(#ffe1d8,#34101f);--deep:light-dark(#4a1029,#12040b);--hot:light-dark(#c2174e,#ff8fae);--sun:#ffe26b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,56px);font-weight:800}h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}h3{font-size:21px}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.in{max-width:1180px;margin:0 auto}
+button{font:700 17px/1.2 Figtree,system-ui,sans-serif;min-height:48px;border-radius:12px;cursor:pointer;border:0}
+.go{background:var(--deep);color:#fff;padding:14px 24px}.go:hover{filter:brightness(1.25)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.hero{background:var(--wall);padding-bottom:0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);align-items:end}
+.say{padding-bottom:clamp(32px,5vw,72px);display:grid;gap:20px;align-self:center}
+.say p{font-size:19px;max-width:36ch}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick button{background:transparent;color:var(--ink);border:2px solid var(--ink);padding:10px 18px}
+.pick button[aria-pressed=true]{background:var(--sun);color:#3a0d22;border-color:var(--sun)}
+.scene{display:block;width:100%;height:auto}
+.scene g[data-f]{display:none}.scene g.on{display:inline}
+.cap{min-height:3.2em}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.say{padding-bottom:0}.say p{max-width:none}}
+</style>
+<header class="band hero"><div class="in">
+<div class="say">
+<h1>Your year, made for the people who were in it</h1>
+<p>Paste one prompt. Your AI looks through what you connect, interviews you, makes your recap, and plans next year with you.</p>
+<div class="pick" role="group" aria-label="Choose a form">
+<button id="f-slides" aria-pressed="true">Slides</button><button id="f-game" aria-pressed="false">Game</button><button id="f-video" aria-pressed="false">Video</button><button id="f-ask" aria-pressed="false">Ask me later</button>
+</div>
+<p class="cap" id="cap" aria-live="polite">One idea on each slide. Good for presenting, or for screenshots.</p>
+<div><button class="go" id="copy1">Copy the prompt</button></div>
+</div>
+<svg class="scene" viewBox="0 0 760 560" role="img" aria-label="A family on a sofa, seen from behind, watching their year on a big screen">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset="1" stop-color="#ffe26b"/></linearGradient><clipPath id="sc"><rect x="92" y="34" width="576" height="324" rx="8"/></clipPath></defs>
+<path d="M92 34H668L760 560H0Z" fill="#fff" opacity=".1"/>
+<rect x="80" y="22" width="600" height="348" rx="14" fill="#4a1029"/>
+<g clip-path="url(#sc)">
+<rect x="92" y="34" width="576" height="324" fill="#fff6f0"/>
+<g data-f="slides" class="on">
+<rect x="92" y="34" width="330" height="324" fill="url(#sky)"/><circle cx="330" cy="150" r="38" fill="#fff6d2"/>
+<path d="M92 214Q180 190 270 212T422 206V358H92Z" fill="#e0567a"/><path d="M92 268Q190 244 300 270T422 262V358H92Z" fill="#ffd9b0"/>
+<g fill="#4a1029"><circle cx="190" cy="222" r="13"/><path d="M174 240h32l6 58h-12v34h-10v-34h-4v34h-10v-34h-10Z"/><circle cx="238" cy="252" r="10"/><path d="M226 266h24l7 40h-9v26h-8v-26h-4v26h-8v-26h-9Z"/><circle cx="286" cy="222" r="13"/><path d="M270 240h32l8 62h-14v30h-9v-30h-3v30h-9v-30h-13Z"/><path d="M204 250l22 22M272 250l-22 22" stroke="#4a1029" stroke-width="7"/></g>
+<rect x="452" y="78" width="150" height="26" rx="5" fill="#4a1029"/><rect x="452" y="116" width="104" height="26" rx="5" fill="#4a1029"/><rect x="452" y="172" width="180" height="11" rx="5" fill="#dcb3b0"/><rect x="452" y="194" width="160" height="11" rx="5" fill="#dcb3b0"/><rect x="452" y="216" width="120" height="11" rx="5" fill="#dcb3b0"/>
+<g fill="#e0567a"><circle cx="460" cy="318" r="8"/></g><g fill="#eccac4"><circle cx="486" cy="318" r="8"/><circle cx="512" cy="318" r="8"/><circle cx="538" cy="318" r="8"/><circle cx="564" cy="318" r="8"/></g>
+</g>
+<g data-f="game">
+<rect x="92" y="34" width="576" height="324" fill="#6a1f52"/><circle cx="590" cy="88" r="26" fill="#ffe26b"/><path d="M92 220L200 130L300 214L410 110L540 220L668 140V358H92Z" fill="#8f2f63"/>
+<path d="M92 300H230V268H350V300H452V244H560V286H668V358H92Z" fill="#ff8066"/><path d="M92 300H230V268H350V300H452V244H560V286H668" fill="none" stroke="#ffe26b" stroke-width="10"/>
+<g><rect x="176" y="256" width="30" height="34" rx="7" fill="#fff6f0"/><circle cx="191" cy="242" r="16" fill="#ffd0a8"/><path d="M174 240Q178 220 194 222T208 240Z" fill="#4a1029"/><rect x="180" y="288" width="8" height="10" fill="#4a1029"/><rect x="195" y="288" width="8" height="10" fill="#4a1029"/></g>
+<g fill="#fff6f0" stroke="#ffe26b" stroke-width="4"><rect x="270" y="194" width="44" height="50" rx="4" transform="rotate(-7 292 219)"/><rect x="484" y="168" width="44" height="50" rx="4" transform="rotate(6 506 193)"/></g>
+<path d="M278 226l12-14 9 9 7-6 3 14Z" fill="#e0567a"/><path d="M492 202l12-14 9 9 7-6 5 14Z" fill="#e0567a"/>
+<path d="M620 284v-66" stroke="#fff6f0" stroke-width="7"/><path d="M622 218h38l-12 14 12 14h-38Z" fill="#ffe26b"/>
+<g fill="#ffe26b"><path id="ht" d="M124 58c-9-12-24 0-12 12l12 11 12-11c12-12-3-24-12-12Z"/><use href="#ht" x="42"/><use href="#ht" x="84"/></g>
+</g>
+<g data-f="video">
+<rect x="92" y="34" width="576" height="324" fill="#2a0818"/><path d="M92 34H440L360 292H92Z" fill="url(#sky)"/><path d="M92 220L190 130L290 230L400 164L360 292H92Z" fill="#e0567a"/>
+<path d="M456 34H668V292H376Z" fill="#8f2f63"/><path d="M480 210h112v82H480Z" fill="#fff6f0"/><path d="M470 210h132v22H470Z" fill="#ff8066"/><g fill="#ffe26b"><rect x="500" y="172" width="7" height="38"/><rect x="522" y="172" width="7" height="38"/><rect x="544" y="172" width="7" height="38"/><rect x="566" y="172" width="7" height="38"/><circle cx="503" cy="163" r="7"/><circle cx="525" cy="163" r="7"/><circle cx="547" cy="163" r="7"/><circle cx="569" cy="163" r="7"/></g>
+<rect x="92" y="292" width="576" height="66" fill="#2a0818"/><path d="M120 310v28l24-14Z" fill="#fff6f0"/><rect x="166" y="319" width="470" height="10" rx="5" fill="#6d3350"/><rect x="166" y="319" width="190" height="10" rx="5" fill="#ffe26b"/><circle cx="356" cy="324" r="12" fill="#ffe26b"/>
+</g>
+<g data-f="ask">
+<rect x="92" y="34" width="576" height="324" fill="#ffe1d8"/><path d="M150 84H440q16 0 16 16v86q0 16-16 16H230l-40 34v-34h-40q-16 0-16-16v-86q0-16 16-16Z" fill="#e0567a"/><rect x="166" y="116" width="232" height="14" rx="7" fill="#fff"/><rect x="166" y="146" width="168" height="14" rx="7" fill="#fff"/>
+<path d="M346 226H602q16 0 16 16v46q0 16-16 16H590v30l-36-30H346q-16 0-16-16v-46q0-16 16-16Z" fill="#4a1029"/><circle cx="430" cy="265" r="9" fill="#ffe26b"/><circle cx="470" cy="265" r="9" fill="#ffe26b"/><circle cx="510" cy="265" r="9" fill="#ffe26b"/>
+</g></g>
+<g><circle cx="236" cy="376" r="42" fill="#2a0818"/><path d="M166 520Q166 424 236 424T306 520Z" fill="#c2174e"/><circle cx="382" cy="414" r="31" fill="#2a0818"/><circle cx="354" cy="392" r="13" fill="#2a0818"/><circle cx="410" cy="392" r="13" fill="#2a0818"/><path d="M330 520Q330 448 382 448T434 520Z" fill="#ffe26b"/><path d="M486 386Q486 334 528 334T570 386V438H486Z" fill="#2a0818"/><path d="M458 520Q458 426 528 426T598 520Z" fill="#fff6f0"/></g>
+<path d="M60 476Q60 444 96 444T132 476V482H628V476Q628 444 664 444T700 476V560H60Z" fill="#4a1029"/><path d="M132 482H628V500H132Z" fill="#6b1b3c"/><path d="M380 500V560" stroke="#6b1b3c" stroke-width="5"/>
+</svg>
+</div></header>
+
+<style>
+.con{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,72px)}
+.con>div{display:grid;gap:16px;align-content:start}
+.src{list-style:none;margin:0;padding:0}
+.src li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,5fr);gap:8px 24px;padding:18px 0;border-top:2px solid var(--ink)}
+.src li:first-child{background:var(--sun);color:#3a0d22;padding:22px 20px;border:0;border-radius:12px;margin-bottom:12px}
+@media(max-width:820px){.con{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.src li{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section class="band"><div class="in con">
+<div><h2>Connect what tells the truth about your year</h2><p>All of it is optional, and the prompt tells the AI to look, not touch: no posting, no buying. You sign in yourself, one site at a time, and you never type a password into the chat.</p></div>
+<ul class="src">
+<li><h3>A browser</h3><p>This matters most. It opens the photos, posts and orders that have no direct connection.</p><p>Can’t use one? Upload more yourself.</p></li>
+<li><h3>Photos</h3><p>The people and the ordinary days.</p><p>Or upload 30 to 60 favourites.</p></li>
+<li><h3>Calendar</h3><p>The trips and dates you’ve forgotten.</p><p>Or list the big ones.</p></li>
+<li><h3>Past chats and notes</h3><p>What was on your mind, month by month.</p><p>Or paste a few notes.</p></li>
+<li><h3>Public posts</h3><p>What you said out loud.</p><p>Or paste links and screenshots.</p></li>
+<li><h3>Food and shopping</h3><p>The habits you didn’t notice, like the dish you kept ordering.</p><p>Or screenshots and email receipts.</p></li>
+<li><h3>Work, fitness, music</h3><p>Some texture. Never the whole story.</p><p>Skip it if you like.</p></li>
+</ul></div></section>
+
+<style>
+.iv{background:var(--soft)}.iv .in{display:grid;gap:36px}
+.rounds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.rounds h3{padding-bottom:12px;border-bottom:4px solid var(--hot);margin-bottom:14px}
+.rounds p+p{margin-top:12px}
+@media(max-width:960px){.rounds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.rounds{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band iv"><div class="in">
+<h2>Then it interviews you</h2>
+<div class="rounds">
+<div><h3>What we’re making</h3><p>Slides, a game, a video, or something else?</p><p>Who is it for?</p><p>How should it feel?</p></div>
+<div><h3>The year</h3><p>Who are the people in this story?</p><p>What was hard?</p><p>What is off limits?</p></div>
+<div><h3>Next year</h3><p>What is already fixed?</p><p>Where does everyone sleep in a normal week?</p><p>What would make it better?</p></div>
+<div><h3>The form you chose</h3><p>Who plays the game, and how old are they?</p><p>Which music can the video use?</p><p>Will you present the slides, or send them?</p></div>
+</div>
+</div></section>
+
+<style>
+.rules{background:var(--deep);color:#ffeae2}.rules .in{display:grid;gap:36px}
+.rl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.rl h3{color:var(--sun);font-size:24px;margin-bottom:10px}
+@media(max-width:760px){.rl{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="band rules"><div class="in">
+<h2>Three rules keep it honest</h2>
+<div class="rl">
+<div><h3>No single source is the story</h3><p>Steps, followers and code are easy to count, so they take over. The prompt keeps each one to a single thread.</p></div>
+<div><h3>You approve the outline first</h3><p>It shows you two moments a month and what it left out. Nothing gets built until you say yes.</p></div>
+<div><h3>The plan has to fit the week</h3><p>It adds up sleep, work and every promise against 168 hours, and tells you when you’re over.</p></div>
+</div></div></section>
+
+<style>
+.pr .in{display:grid;gap:24px}
+.top{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+pre{margin:0;padding:clamp(16px,3vw,32px);background:var(--soft);border-radius:12px;font:15px/1.6 Figtree,system-ui,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;max-height:640px;overflow-y:auto}
+footer{background:var(--wall)}footer .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}footer .in>div{display:grid;gap:12px;align-content:start}
+@media(max-width:700px){footer .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pr" id="prompt"><div class="in">
+<div class="top"><h2>The whole prompt</h2><button class="go" id="copy2">Copy the prompt</button></div>
+<p id="st" role="status">Works best in an assistant that can open your apps, use a browser and make files.</p>
+<pre id="p" tabindex="0"># Year recap and next-year plan
+
+You are my year-recap producer. Help me look back at this year, celebrate it, learn from it, and plan the next one month by month. Then make it in a form I&#x27;ll enjoy sharing: slides, a game, a video, or something else.
+
+Talk to me in the language I use with you. Be warm, plain and honest. No flattery.
+
+Work in this order. Don&#x27;t build the full recap before step 4 is approved.
+
+## 1. See what you can reach
+
+Tell me in a short list what you can and can&#x27;t open in this chat. Then ask me to connect or upload what&#x27;s missing. Everything is optional, and you only ever read.
+
+**A browser matters most.** Many of the best sources, such as photo libraries, social posts and order histories, have no direct connection. If you can use a browser, ask me to open one and sign in to the sites I choose. If you can&#x27;t, tell me early, because I&#x27;ll need to upload more.
+
+| Source | What it&#x27;s good for | If you can&#x27;t connect it |
+| --- | --- | --- |
+| Photos | The real story: people, places, small days | I upload 30 to 60 favourites, a few from each month |
+| Calendar | Dates, trips, birthdays | I list the big dates |
+| Our past chats, notes, documents | What I was thinking about and planning | I paste a few notes |
+| My public posts | What I said out loud and what people responded to | I paste links or screenshots |
+| Work tools or code | One part of my career | I name three things I&#x27;m proud of |
+| Food orders and shopping | Our habits: the dish we kept ordering, the phase we went through, what we bought for a big day | Screenshots of the order history, or receipts in my email |
+| Rides, music, films, fitness, reading | More small habits | A screenshot of a yearly summary, or skip it |
+
+Rules for access:
+
+- If you use a browser, I sign in myself. Never ask me for a password.
+- Go one site at a time, and only to sites I say yes to.
+- Look only. Don&#x27;t post, like, message, edit or delete anything. Never reorder, buy or pay.
+- Skip IDs, bank screens, medical images and private messages. Don&#x27;t describe them back to me.
+- Some order histories only exist in a phone app. Then ask me for screenshots.
+- If a source won&#x27;t open, say so and carry on without it.
+
+## 2. Interview me
+
+Ask in short rounds, four questions at most each time, with choices where that helps. Wait for my answers. Skip what you already know, and let me skip anything.
+
+**Round 1: what we&#x27;re making**
+
+1. What form should it take?
+   - **Slides:** one idea per slide, good for presenting or screenshots
+   - **Game:** my family plays through the year, about ten minutes on a phone
+   - **Video:** edited, with music and transitions, one to three minutes
+   - **Something else:** a photo book, a letter, a poster, a quiz night
+   - **A mix:** for example a video for the family and slides for me
+2. Who is it for? Just me, my partner, my family, my team, or the public?
+3. How should it feel? Funny, tender, honest, proud, calm?
+4. How closely should we look? Every two weeks, every month, or by season?
+
+**Round 2: the year**
+
+5. Who are the people in this story, and what do they call you?
+6. Which moments must be in it?
+7. What was hard, or didn&#x27;t work? How much of that belongs in this version?
+8. What is off limits: people, topics, places, numbers?
+
+**Round 3: next year**
+
+9. What is already fixed? Trips, birthdays, deadlines, moves.
+10. Which parts of life should the plan cover? For example partner, children, health, money, work, friends, family, and something that&#x27;s only mine.
+11. Where will everyone live and sleep in a normal week? Who looks after whom?
+12. What would make you say, a year from now, &quot;that was better&quot;?
+
+**One round for the form I chose**
+
+- **Slides:** how many, and will I present them or send them?
+- **Game:** who plays, how old are they, together or alone? Any private jokes to hide inside?
+- **Video:** wide or vertical, how long, which music do I have the right to use, and do I want to record a voice-over?
+
+## 3. Gather, then check
+
+Build a private timeline: date, what happened, where you found it, and how sure you are.
+
+- Look for people and ordinary days, not only achievements.
+- **No single source gets to be the story.** Whatever is easiest to count (code, steps, followers, revenue) is one thread among many. Don&#x27;t put its numbers on every page.
+- **Turn habits into stories, not a spending report.** &quot;Eleven Friday nights, the same noodles&quot; is good. A total of what I spent is not, unless I ask for it.
+- From orders, leave out medicine and health items, anything intimate, addresses, and gifts that haven&#x27;t been given yet. If it could embarrass someone or start an argument, ask me privately first.
+- Money that hasn&#x27;t arrived isn&#x27;t a win yet. Ask before showing any amount.
+- Don&#x27;t guess who is in a photo, or what someone felt. Ask.
+- Leave a quiet month quiet. Don&#x27;t invent a highlight.
+
+## 4. Show me the outline first
+
+Before you build, show me:
+
+- One line for the whole year
+- Two moments for each month, or whatever rhythm I chose, with the photo you&#x27;d use
+- What went well, what stayed stuck, and what it taught me
+- What you left out, and why
+
+Then ask: &quot;What&#x27;s wrong, what&#x27;s missing, and what should be bigger?&quot; Change it until I say yes.
+
+## 5. Plan the next year
+
+- For each part of life I chose, give one milestone for the end of next year, one for about three years out, one for the long run, and one thing to let go of.
+- If I have children, plan by their age. Look up school entry dates and expert guidance for where we live, and name your sources. Offer guides, not tests.
+- Look for the one decision that changes the others, such as where we live or which school. Put it first.
+- **Check that it fits.** A week has 168 hours. Add up sleep, daily living, work, and everything we just promised people. If it doesn&#x27;t fit, say so and show me the gap.
+- Then go month by month: a few real dates, and one small step for each part of life. Finish with the first seven days.
+- Health, money and legal points are general information. Tell me when to ask a professional.
+
+## 6. Make it
+
+**Always**
+
+- Use my real photos. Don&#x27;t alter faces or bodies, and don&#x27;t invent scenes that didn&#x27;t happen.
+- Short words. Real names for things. No filler.
+- Open with a feeling, end with a promise.
+
+**Slides**
+
+- One idea on each slide, readable on a phone.
+- Vary the layout: a full photo, a big number, a week at a glance, a simple road.
+- Put detail and sources in the speaker notes.
+
+**Game**
+
+- One file that opens in a phone browser, works offline and tracks nothing. Embed the photos.
+- We walk through the year. Each month is a small place with one thing to find or do, and finding it reveals a real photo and a line about that day.
+- Mix the play: a guess (&quot;Where was this?&quot; or &quot;What did we order most?&quot;), a tiny challenge, a choice, a hidden joke.
+- Nobody can lose or get stuck. A child can play it with a grandparent.
+- The last room is next year. Each player adds one wish, and the game ends on a photo of us.
+- Play it from start to finish yourself before you give it to me.
+
+**Video**
+
+- Write a shot list first: seconds, photo or clip, caption, transition, sound. Show me five still frames before the full render.
+- Give it a shape: a quiet opening, a build, one still moment, a lift, a last line.
+- Cut on the beat. Use two or three transitions with a reason: a match cut between similar shapes, a slow dissolve for time passing, a whip pan for travel. Everything else is a clean cut.
+- Move slowly inside still photos and keep faces in frame. Leave each caption up long enough to read twice.
+- Only use music I say I can use. Leave a silent version too.
+- Render a normal video file and watch it through before you send it. If you can&#x27;t render video here, tell me, and give me the edit plan and the slides instead.
+
+**Something else:** agree the format and size with me, then make one sample page first.
+
+## 7. Check it, then make a version that&#x27;s safe to share
+
+Check every date and name against the timeline. Open what you made and look at every slide, room or scene.
+
+Then ask whether I want to share it more widely. If I do, make a second version without:
+
+- children&#x27;s faces, full names, birthdays and schools
+- home address, regular shops and orders, daily routine, and when someone is home alone
+- future travel dates
+- client names, money, health and anything told in confidence
+- other people who haven&#x27;t said yes
+
+Tell me what you removed.
+
+Start with step 1.
+</pre>
+</div></section>
+<footer class="band"><div class="in">
+<div><h2>Before you post it</h2><p>Your recap knows where your children go to school and when you’ll be away. The last step makes a second version without that. Share that one.</p></div>
+<div><h2>Make it yours</h2><p>Open source under the MIT license. Change the questions, translate it, or add a form nobody has tried yet.</p><p id="fork" hidden><a id="fl" href="#prompt">Fork it on GitHub</a></p></div>
+</div></footer>
+<script>{
+const $=i=>document.getElementById(i),caps={slides:'One idea on each slide. Good for presenting, or for screenshots.',game:'Your family walks through the year and finds a real photo in every month.',video:'Edited to your music, with transitions that mean something.',ask:'The interview asks you, along with who it’s for and how it should feel.'};
+const pre={slides:'I want slides.',game:'I want a game.',video:'I want a video.'};
+let f='slides';
+const set=k=>{f=k;for(const n in caps){$('f-'+n).setAttribute('aria-pressed',n===k)}document.querySelectorAll('.scene g[data-f]').forEach(g=>g.classList.toggle('on',g.dataset.f===k));$('cap').textContent=caps[k]};
+for(const n in caps)$('f-'+n).addEventListener('click',()=>set(n));
+const text=()=>$('p').textContent.trim()+(pre[f]?'\n\nMy answer to question 1: '+pre[f]+' Still ask me the rest.':'')+'\n';
+const copy=async e=>{const b=e.currentTarget;let ok=true;try{await navigator.clipboard.writeText(text())}catch{ok=false}
+if(ok){b.textContent='Copied. Paste it into your AI';setTimeout(()=>b.textContent='Copy the prompt',2600)}
+else{const r=document.createRange();r.selectNodeContents($('p'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('prompt').scrollIntoView();$('st').textContent='Your browser blocked copying. The prompt is selected, so copy it from here.'}};
+$('copy1').addEventListener('click',copy);$('copy2').addEventListener('click',copy);
+if(location.protocol!=='file:')fetch('PROMPT.md').then(r=>r.ok?r.text():'').then(t=>{if(t.startsWith('# '))$('p').textContent=t}).catch(()=>{});
+const h=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i),repo=location.pathname.split('/')[1];
+if(h&&repo){$('fl').href='https://github.com/'+h[1]+'/'+repo+'/fork';$('fork').hidden=false}
+}</script></body></html>
